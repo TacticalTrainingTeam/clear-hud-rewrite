@@ -4,7 +4,7 @@
 if (!hasInterface) exitWith {};
 
 //initiate the cba keybind
-private _keybind = [
+[
     ELSTRING(main,name),
     QGVAR(toggleChat),
     [LSTRING(chatKeybindName),LSTRING(chatKeybindTooltip)],
